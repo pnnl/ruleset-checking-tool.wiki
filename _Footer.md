@@ -1,2 +1,2 @@
 ### PNNL
-[Repo](https://github.com/pnnl/ruleset-checking-tool) / [ASHRAE Std 229](https://tpc.ashrae.org/?cmtKey=9ffa4db6-eebe-4418-a8c4-d0c220603735) / [DOE announcement](https://www.energy.gov/eere/buildings/ashrae-standard-229p-development)
+[Repo](https://github.com/pnnl/ruleset-checking-tool) /[PyPI release](https://pypi.org/project/ruleset-checking-tool/) /[ASHRAE Std 229](https://tpc.ashrae.org/?cmtKey=9ffa4db6-eebe-4418-a8c4-d0c220603735) / [DOE announcement](https://www.energy.gov/eere/buildings/ashrae-standard-229p-development)
