@@ -1,6 +1,7 @@
 * [Home](Home)
 * [ASHRAE Standard 229](Standard229)
 * [Installation](Installation)
+  * [Method 1: Installing from Source Code (GitHub)](method-1-installing-from-source-code-github)
 * [RCT Web Service](WebService)
   * [Base URL](WebService#base-url)
   * [Run a Evaluation](WebService#run-a-successful-project-evaluation)
