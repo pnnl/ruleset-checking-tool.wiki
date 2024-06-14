@@ -1,5 +1,3 @@
-# How to use RCT
-
 # Installation Guide for PNNL-RCT
 This section covers two methods for installing the PNNL-RCT: installing from source code via GitHub and installing via `pip`.
 
