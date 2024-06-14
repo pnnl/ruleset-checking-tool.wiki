@@ -4,6 +4,7 @@
   * [Method 1: Installing from Source Code (GitHub)](Installation#method-1-installing-from-source-code-github)
   * [Method 2: Installing via Pip](Installation#method-2-installing-via-pip)
   * [Method 3: Installing via Poetry](Installation#method-3-installing-via-poetry)
+* [Getting Started](Start)
 * [RCT Web Service](WebService)
   * [Base URL](WebService#base-url)
   * [Run a Evaluation](WebService#run-a-successful-project-evaluation)
